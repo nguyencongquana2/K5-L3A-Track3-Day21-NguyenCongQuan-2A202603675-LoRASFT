@@ -3,7 +3,7 @@
 Nhóm: Nguyễn Công Quân (cá nhân) · Máy: laptop Windows 11, GPU NVIDIA RTX 3060 Laptop 6 GB (bf16) · Adapter: live do tôi tự train
 Đường: LogiX · Model: Qwen/Qwen3-0.6B
 Repo: K5-L3A-Track3-Day21-NguyenCongQuan-2A202603675-LoRASFT · Thành viên và đóng góp: xem `TEAM.md`
-Link adapter / GGUF: đang upload lên Google Drive, sẽ cập nhật link tại đây (adapter `n21-lora-adapter.zip`, GGUF `n21-Q4_K_M.gguf`) · Công cụ AI đã dùng: Claude Code (Claude Opus 5.5) để chạy lệnh, sửa lỗi môi trường và soạn nháp báo cáo; mọi số liệu lấy từ `results/`
+Link adapter / GGUF: https://drive.google.com/drive/folders/1uSy5v_v-w3KgBdtNp2_ujqSOHcKgW5Fr?usp=sharing (adapter `n21-lora-adapter.zip`, GGUF `n21-f16.gguf`; bản Q8_0 / Q4_K_M không upload, kết quả của chúng nằm ở `results/export.json`) · Công cụ AI đã dùng: Claude Code (Claude Opus 5.5) để chạy lệnh, sửa lỗi môi trường và soạn nháp báo cáo; mọi số liệu lấy từ `results/`
 
 ## 1 · Mask audit
 Ở mode `decision`, chỉ quyết định cuối của mỗi dòng (`<tool_call>…</tool_call><|im_end|>`) mang loss: 37 / 1194 token (3.1%) ở dòng mẫu, 3.08% trên toàn tập train.
